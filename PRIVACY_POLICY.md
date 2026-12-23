@@ -1,191 +1,64 @@
-# Privacy Policy for MCLX Wallet
+# Privacy Policy for AbabilX Wallet
 
-**Last Updated:** [Current Date]
+**Last Updated:** December 24, 2026
 
-## 1. Introduction
+This policy covers AbabilX Wallet version 1.1.0 and later for Android.
 
-MCLX Wallet ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application ("App").
+## The short version
 
-## 2. Information We Collect
+AbabilX Wallet collects nothing and sends nothing by itself. Your data stays on your phone unless you choose to share a file of it.
 
-### 2.1 Information You Provide
+## What the app keeps
 
-- **Account Information**: When you create an account, we may collect your email address, username, and password
-- **Financial Data**: Transaction amounts, categories, dates, and descriptions you enter into the App
-- **Profile Information**: Any additional information you choose to provide
+- Your name, the bird you picked and your country
+- The money you had when you started
+- Your entries: amount, category, note, day and time, and whether it is money in or out
+- Your currency choice and theme choice
+- Any quick adds you save (money in or out, category, note, amount)
 
-### 2.2 Information Collected Automatically
+They are saved in the app's private storage on your phone.
 
-- **Device Information**: Device type, operating system, and unique device identifiers
-- **Usage Data**: How you interact with the App, features used, and time spent
-- **App Performance**: Crash reports and performance metrics to improve the App
+## What the app does not do
 
-### 2.3 Third-Party Information
+- It has no account and no login.
+- It has no server, and it does not ask Android for internet access.
+- It has no ads, analytics or crash reporting.
+- We never receive your data, so we cannot see, sell or share it.
 
-- **Authentication Services**: If you use third-party authentication (like Google or Apple), we may receive basic profile information
-- **Analytics**: We may use analytics services to understand App usage patterns
+## Sharing your history
 
-## 3. How We Use Your Information
+- You can make an Excel (.xlsx), PDF or CSV file of one month or of everything, and
+  send it to another app with Android's share sheet.
+- A file leaves your phone only when you choose to share it. From then on the rules
+  of the app or service you send it to apply.
+- The PDF shows your name in its title. File names do not contain your name.
+- The app keeps the last file it made in its temporary storage, and deletes it when
+  you make another one or open the app again. It cannot delete copies you have
+  already shared or saved elsewhere.
 
-### 3.1 Primary Uses
+## Backup and deletion
 
-- **App Functionality**: To provide and maintain the App's core features
-- **Account Management**: To create and manage your account
-- **Data Processing**: To process and display your financial information
-- **Customer Support**: To respond to your inquiries and provide support
+- There is no backup. Android app backup is turned off for this app.
+- Some phone makers' phone-to-phone transfer tools may still copy app data to your new phone.
+- You can delete one entry, or everything with "Delete everything" in Settings.
+- **Uninstalling the app, or clearing its data, permanently deletes everything.** It cannot be recovered.
 
-### 3.2 Improvement and Analytics
+## Security
 
-- **App Improvement**: To analyze usage patterns and improve the App
-- **Bug Fixes**: To identify and resolve technical issues
-- **Feature Development**: To develop new features based on user needs
+The app relies on your phone's own protection for app data. It has no password or
+encryption of its own, so anyone who can unlock your phone can open the app.
 
-### 3.3 Legal Compliance
+## Earlier versions
 
-- **Legal Obligations**: To comply with applicable laws and regulations
-- **Terms Enforcement**: To enforce our Terms and Conditions
-- **Security**: To protect against fraud and abuse
+Versions before 1.1.0 required an account and stored transactions on a server.
+This version does neither. For questions about data from an earlier version,
+contact us.
 
-## 4. Data Storage and Security
+## Changes
 
-### 4.1 Local Storage
+If this policy changes, the date above changes with it.
 
-- **Primary Storage**: Your financial data is stored locally on your device
-- **Data Control**: You have full control over your financial information
-- **No Cloud Storage**: We do not store your financial data on our servers
+## Contact
 
-### 4.2 Security Measures
-
-- **Encryption**: Data transmission is encrypted using industry-standard protocols
-- **Secure Storage**: Local data is stored securely on your device
-- **Access Controls**: Account access is protected with secure authentication
-
-### 4.3 Data Backup
-
-- **User Responsibility**: You are responsible for backing up your data
-- **No Automatic Backup**: We do not automatically backup your financial data
-- **Export Options**: You may have options to export your data
-
-## 5. Information Sharing and Disclosure
-
-### 5.1 We Do Not Share
-
-- **Financial Data**: We do not share your financial information with third parties
-- **Personal Information**: We do not sell, rent, or trade your personal information
-
-### 5.2 Limited Sharing
-
-We may share information only in the following circumstances:
-
-- **Legal Requirements**: When required by law or legal process
-- **Safety and Security**: To protect our rights, property, or safety
-- **Service Providers**: With trusted service providers who assist in App operation (under strict confidentiality agreements)
-
-### 5.3 Aggregated Data
-
-- **Anonymous Analytics**: We may share aggregated, anonymized data for research and improvement purposes
-- **No Personal Identification**: This data cannot be used to identify individual users
-
-## 6. Your Rights and Choices
-
-### 6.1 Access and Control
-
-- **View Your Data**: You can view all data stored in the App
-- **Edit Information**: You can modify your account information and financial data
-- **Delete Data**: You can delete your account and associated data
-
-### 6.2 Data Portability
-
-- **Export Data**: You may request an export of your data
-- **Transfer Rights**: You have the right to transfer your data to another service
-
-### 6.3 Opt-Out Options
-
-- **Analytics**: You may opt out of analytics data collection
-- **Marketing**: You may opt out of marketing communications (if any)
-
-## 7. Children's Privacy
-
-### 7.1 Age Requirements
-
-- **Minimum Age**: The App is not intended for children under 13
-- **Parental Consent**: We do not knowingly collect information from children under 13
-- **Removal**: If we discover we have collected information from a child under 13, we will delete it
-
-## 8. International Data Transfers
-
-### 8.1 Data Location
-
-- **Local Storage**: Your data is stored locally on your device
-- **No International Transfer**: We do not transfer your financial data internationally
-- **Compliance**: We comply with applicable data protection laws
-
-## 9. Data Retention
-
-### 9.1 Retention Period
-
-- **Active Accounts**: Data is retained while your account is active
-- **Deleted Accounts**: Data is permanently deleted when you delete your account
-- **Inactive Accounts**: We may delete inactive accounts after a reasonable period
-
-### 9.2 Backup Data
-
-- **Local Backups**: Any local backups you create are your responsibility
-- **No Server Backups**: We do not maintain server-side backups of your financial data
-
-## 10. Third-Party Services
-
-### 10.1 Authentication Services
-
-- **Clerk Authentication**: We use Clerk for user authentication
-- **Third-Party Policies**: Please review Clerk's privacy policy for their data practices
-
-### 10.2 Analytics Services
-
-- **Usage Analytics**: We may use analytics services to understand App usage
-- **Anonymous Data**: Analytics data is anonymized and aggregated
-
-## 11. Changes to This Privacy Policy
-
-### 11.1 Updates
-
-- **Notification**: We will notify you of significant changes to this policy
-- **Continued Use**: Continued use of the App after changes constitutes acceptance
-- **Review**: We encourage you to review this policy periodically
-
-## 12. Contact Information
-
-If you have questions about this Privacy Policy or our data practices, please contact us:
-
-- **Email**: [Your Contact Email]
-- **Website**: [Your Website]
-- **Address**: [Your Business Address]
-
-## 13. Legal Basis for Processing (GDPR)
-
-If you are in the European Union, our legal basis for processing your information includes:
-
-- **Consent**: When you agree to our data processing
-- **Contract**: To provide the App services you requested
-- **Legitimate Interest**: To improve and secure the App
-- **Legal Obligation**: To comply with applicable laws
-
-## 14. California Privacy Rights (CCPA)
-
-If you are a California resident, you have additional rights:
-
-- **Right to Know**: Request information about data collection and sharing
-- **Right to Delete**: Request deletion of your personal information
-- **Right to Opt-Out**: Opt out of the sale of personal information (we do not sell personal information)
-
-## 15. Data Breach Notification
-
-In the unlikely event of a data breach:
-
-- **Prompt Notification**: We will notify affected users promptly
-- **Regulatory Compliance**: We will comply with applicable breach notification laws
-- **Remedial Actions**: We will take appropriate steps to address the breach
-
----
-
-**Note:** This Privacy Policy should be reviewed by a legal professional to ensure compliance with local data protection laws and regulations in your jurisdiction.
+- Email: imurad2020@gmail.com
+- Signal: imurad.12
