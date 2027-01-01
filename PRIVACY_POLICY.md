@@ -1,6 +1,6 @@
 # Privacy Policy for AbabilX Wallet
 
-**Last Updated:** December 26, 2026
+**Last Updated:** January 1, 2027
 
 This policy covers AbabilX Wallet version 1.2.0 and later for Android.
 
@@ -17,6 +17,7 @@ AbabilX servers, where AbabilX can read it.
 - Your entries: amount, category, note, day and time, and whether it is money in or out
 - Your currency choice and theme choice
 - Any quick adds you save (money in or out, category, note, amount)
+- Any categories you add (name and emoji)
 
 They are saved in the app's private storage on your phone.
 
@@ -32,19 +33,23 @@ They are saved in the app's private storage on your phone.
 - AbabilX can read them. It uses them to keep your wallet on your devices and to show
   the report in your AbabilX profile, which only your account can see.
 - The data is sent over an encrypted connection (HTTPS). It is not end-to-end encrypted.
-- Quick adds and your theme choice stay on your phone.
+- Quick adds, your own list of categories and your theme choice stay on your phone. The name
+  of a category goes with each entry that uses it.
 - The app receives your AbabilX account id, name and username. Sign-in keys are kept in
   the phone's secure storage.
 - AbabilX sees the sign-in in your account's device list, where you can remove it.
 
 ## Naming a person on an entry (optional)
 
-- When you are signed in you can note who an entry was with.
-- For that, the app gets the names, usernames and pictures of the AbabilX
+- You can note who an entry was with, or whose money you keep.
+- You can add people yourself: a name and, if you like, a phone number, a word to know them
+  by and a photo or an icon. The number, the word and the photo stay on this phone and are
+  never sent. They are deleted when you delete everything, sign out or uninstall the app.
+- When you are signed in, the app also gets the names, usernames and pictures of the AbabilX
   people you are connected with, and which ten you talked with last. The list is kept on your phone for offline use. It is
   removed when you sign out or choose "Delete everything".
-- The person you choose is saved on your phone and, with the entry, in your AbabilX
-  account. You can see it, and AbabilX can read it like the rest of your wallet. Nobody
+- The name of the person you choose is saved with the entry on your phone and, when you are
+  signed in, in your AbabilX account. You can see it, and AbabilX can read it like the rest of your wallet. Nobody
   else sees it, and that person is never told.
 - Your messages and phone book are not read.
 - You can remove the name from any entry.
@@ -52,10 +57,14 @@ They are saved in the app's private storage on your phone.
 
 ## Photos on an entry (optional)
 
-- You can take up to 4 photos for an entry. The app opens your phone's own camera app, so
-  it asks for no camera permission.
-- The photos stay in this app's own folder on this phone. They are never sent to AbabilX,
-  not put in your gallery and not part of a file you share.
+- You can add up to 4 photos to an entry. To take one, the app opens your phone's own
+  camera app, so it asks for no camera permission.
+- To choose from your gallery, it opens your phone's own photo picker, so it asks for no
+  gallery permission. It sees only the photos you choose and keeps its own smaller copy
+  of each; your original stays untouched.
+- The app's copies stay in this app's own folder on this phone. They are never sent to
+  AbabilX, the app does not put them in your gallery and they are not part of a file you
+  share.
 - The place and camera details are removed from each photo.
 - They are deleted when you delete the entry, sign out, choose "Delete everything" or
   uninstall the app. They do not come back on another phone.
@@ -79,6 +88,14 @@ They are saved in the app's private storage on your phone.
 
 The app asks Android only for internet access. It is used only for the optional sign-in.
 
+## Home screen widgets (optional)
+
+- Widgets are optional. You see one only when you add it to your home screen.
+- A widget shows your balance, this month's totals or your quick adds there, where anyone
+  who sees your phone can read them.
+- With the app lock on, widgets show no amounts and no quick add names.
+- A widget button only opens the app. It never adds an entry by itself.
+
 ## Sharing your history
 
 - You can make an Excel (.xlsx), PDF or CSV file of one month or of everything, and
@@ -87,7 +104,10 @@ The app asks Android only for internet access. It is used only for the optional 
   of the app or service you send it to apply.
 - When you send it to a person in AbabilX, the AbabilX Talk app on your phone encrypts it
   first. Only the two of you can open it, not AbabilX.
-- The PDF shows your name in its title. File names do not contain your name.
+- The file shows your name. File names do not contain your name.
+- You can also share only the money between you and one person: your name, theirs and, if
+  you leave them on, your notes. Private entries with that person are included only when
+  you choose so.
 - The app keeps the last file it made in its temporary storage, and deletes it when
   you make another one or open the app again. It cannot delete copies you have
   already shared or saved elsewhere.
@@ -109,8 +129,13 @@ The app asks Android only for internet access. It is used only for the optional 
 
 ## Security
 
-The app relies on your phone's own protection for app data. It has no password of its
-own, so anyone who can unlock your phone can open the app.
+- The app relies on your phone's own protection for app data.
+- You can turn on an app lock with two PINs in Settings. It is optional. Without it, anyone
+  who can unlock your phone can open the app.
+- The PINs are kept only as a scrambled value in the phone's secure storage. They are never
+  sent to AbabilX or anyone else.
+- We cannot reset them. If you forget both, you must install the app again, and what is
+  only on this phone is lost.
 
 ## Earlier versions
 
